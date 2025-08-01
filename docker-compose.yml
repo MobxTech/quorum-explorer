@@ -1,0 +1,16 @@
+services:
+  quorum-explorer:
+    image: consensys/quorum-explorer:latest
+    container_name: quorum-explorer
+    restart: unless-stopped
+    volumes:
+      - ./src/config/config.json:/app/config.json:ro
+      - ./env.local:/app/.env.production:ro
+    ports:
+      - "25000:25000"
+    networks:
+      - blockchain-network
+
+networks:
+  blockchain-network:
+    external: true 

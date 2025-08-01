@@ -1,0 +1,29 @@
+{
+  "algorithm": "qbft",
+  "nodes": [
+    {
+      "name": "bootnode",
+      "client": "besu",
+      "rpcUrl": "http://147.93.11.54:8545",
+      "privateTxUrl": ""
+    },
+    {
+      "name": "validator_1",
+      "client": "besu",
+      "rpcUrl": "http://147.93.11.54:8546",
+      "privateTxUrl": ""
+    },
+    {
+      "name": "validator_2",
+      "client": "besu",
+      "rpcUrl": "http://147.93.11.54:8547",
+      "privateTxUrl": ""
+    },
+    {
+      "name": "validator_3",
+      "client": "besu",
+      "rpcUrl": "http://147.93.11.54:8548",
+      "privateTxUrl": ""
+    }
+  ]
+}
